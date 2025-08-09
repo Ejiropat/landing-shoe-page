@@ -1,0 +1,73 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 26px;
+  background-color: whitesmoke;
+}
+
+/* ===== Header ===== */
+header h1 {
+  font-weight: bold;
+}
+
+header .nav-link {
+  transition: color 0.3s ease;
+}
+
+header .nav-link:hover {
+  color: #ffcc00;
+}
+
+/* ===== Hero Section ===== */
+section.bg-primary {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+}
+
+section.bg-primary h2 {
+  font-size: 40px; 
+}
+
+section.bg-primary p {
+  font-size: 19px;
+}
+
+/* ===== Product Cards ===== */
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card .btn {
+  background-color: #007bff;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.card .btn:hover {
+  background-color: #0056b3;
+}
+
+/* ===== Footer ===== */
+footer {
+  font-size: 14px;
+}
+
+footer small {
+  display: block;
+  margin-top: 5px;
+}
